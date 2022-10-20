@@ -1,6 +1,6 @@
 <img src="https://www.infotech.edu.pl/img/technikum_infotech_logo.svg" width="30%"> <br>
 
-## INFOTECH school project for Code Week #1
+## INFOTECH school project for Code Week #2
 
 ### Contributors:
 
@@ -13,11 +13,11 @@
 **(48H)**
 "Make a desktop/**web**/mobile application that is a **teaching** aid and/or adds **variety** to the presentation of topics in the selected subject."
 
-***
-### RUN PROJECT
+
+### [PROJECT](https://github.com/xcvrys/INFOTECH-CW--2/releases/tag/INFOTECH-CW-%232)
 
 
 
-***
+
 
 ## **[DOCS](DOCS)**
